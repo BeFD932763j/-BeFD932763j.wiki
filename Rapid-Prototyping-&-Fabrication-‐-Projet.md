@@ -1,5 +1,7 @@
 rapid prototyping malaysia
 
+Rapid Prototyping & Fabrication ‐ Projet
+
 https://projet.my/rapid-prototyping/
 
 In the ever-evolving landscape of product development, speed and precision are paramount. Businesses striving to stay ahead of the curve understand the importance of rapid prototyping and efficient 3D printing services. Enter Projet.my, your trusted partner in Malaysia, offering top-notch rapid prototyping and 3D printing services to bring your ideas to life swiftly and seamlessly.
